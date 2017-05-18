@@ -36,6 +36,7 @@ Giao diện trang quản lý website bán hàng.
 + Tìm kiếm sản phẩm theo từ khóa, danh mục, giá.
 + Xem hình ảnh sản phẩm dạng slide show.
 + Cho phép zoom ảnh khi xem sản phẩm.
++ Cho phép chọn hình thức vận chuyển.
 + Thêm sản phẩm vào danh sách mua hàng.
 + Xóa sản phẩm ra khỏi danh sách mua hàng.
 + Thanh toán sản phẩm ( Visa, Thanh toán khi nhận hàng,v..v..).
@@ -45,7 +46,11 @@ Giao diện trang quản lý website bán hàng.
 + Thêm sản phẩm vào mục yêu thích.
 + Xem giá trị đơn hàng.
 + Xác nhận hủy đơn hàng.
++ Xử lý khiếu nại.
 + Xác nhận đơn hàng.
++ Hỗ trợ đa ngôn ngữ.
++ Chat hỗ trợ khi truy cập vào web.
++ Bảo mật thông tin khách hàng.
 *** Về phần quản lý website bán hàng.
 + Thêm, xóa, sửa sản phẩm trong trang web.
 + Thiết lập các thông số cho sản phẩm.
@@ -53,7 +58,7 @@ Giao diện trang quản lý website bán hàng.
 + Cảnh báo khi sản phẩm hết hàng.
 + Thêm mới, xóa, sửa thông tin khách hàng.
 + Tìm kiếm theo tên, email, điện thoại, nhóm.
-****** Website được sử dụng thư viện mã nguồn mở Opencart.
+*** Website được sử dụng thư viện mã nguồn mở Opencart.
 
 
 
