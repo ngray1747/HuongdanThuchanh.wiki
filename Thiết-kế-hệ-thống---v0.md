@@ -58,6 +58,8 @@ Giao diện trang quản lý website bán hàng.
 + Cảnh báo khi sản phẩm hết hàng.
 + Thêm mới, xóa, sửa thông tin khách hàng.
 + Tìm kiếm theo tên, email, điện thoại, nhóm.
+
+
 *** Website được sử dụng thư viện mã nguồn mở Opencart.
 
 
