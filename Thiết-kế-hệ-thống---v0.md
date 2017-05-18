@@ -1,6 +1,6 @@
 Welcome to the HuongdanThuchanh wiki!
-Nhóm L4 - Freee
-Người thực hiện : 
+* Nhóm L4 - Freee:
+* Người thực hiện : 
 * Nguyễn Đặng Hoài Duy - 1412086
 * Trần Văn Đạt - 1412125
 * Trần Mạc Tiên - 1412545
