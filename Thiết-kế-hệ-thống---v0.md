@@ -5,30 +5,43 @@ Welcome to the HuongdanThuchanh wiki!
 * Trần Văn Đạt - 1412125
 * Trần Mạc Tiên - 1412545
 ***********************************************************************************************************************
-![](https://scontent.fsgn3-1.fna.fbcdn.net/v/t34.0-12/18554478_1206180692821012_335221822_n.png?oh=6dc75a4737ab72aa57085d77d348d02d&oe=591FD255)![](https://scontent.fsgn3-1.fna.fbcdn.net/v/t34.0-12/18518795_1206180682821013_707561195_n.png?oh=7a17f75c14eb14c4b1239b0ecef352a2&oe=59200D11)
-
-
-Đây là màn hình của người dùng khi  đăng nhập thành công vào hệ thống - trang web sẽ hiển thị các danh sách sản phẩm cũng như các thương hiệu khác. 
-![](https://scontent.fsgn3-1.fna.fbcdn.net/v/t35.0-12/18554098_1512229132129176_1654475027_o.png?oh=da6d232bc97dd16bb2fa876a45aa355a&oe=5920D392)
-Phần footer của trang gồm các thông tin về người phát triển cũng như về nhà cung cấp dịch vụ các điều khoản ( khuyến mãi ) và phần sau cùng là tùy chỉnh account của user.
-![](https://scontent.fsgn3-1.fna.fbcdn.net/v/t34.0-12/18554952_1206180669487681_1577257077_n.png?oh=ce6fd01217f89891367bc9c8a7100612&oe=59200EC5)
-Đây là giao diện khi người dùng bấm vào một sản phẩm. Trang sẽ chuyển đến tran chi tiết scủa sản phẩm.
-
-![](https://scontent.fsgn3-1.fna.fbcdn.net/v/t34.0-12/18578769_1206180659487682_490090951_n.png?oh=2749d1497551c75f81a59705dffd8b47&oe=591FD5FB)
+![](http://sv1.upsieutoc.com/2017/05/24/front.png)
+![](http://sv1.upsieutoc.com/2017/05/24/front2.png)
+Giao diện khi người dùng đã đăng nhập vào hệ thống. Trang sẽ hiện ra các thông tin sản phẩm cũng như danh mục của các loại sản phẩm.
+***********************************************************************************************************************!!!![](http://sv1.upsieutoc.com/2017/05/24/footer.png)
+Phần footer của trang gồm các thông tin về người phát triển cũng như về nhà cung cấp dịch vụ, các điều khoản ( khuyến mãi ) và phần sau cùng là tùy chỉnh account của user.
+***********************************************************************************************************************
+![](http://sv1.upsieutoc.com/2017/05/24/detail.png)
+Đây là giao diện khi người dùng bấm vào một sản phẩm. Trang sẽ chuyển đến tran chi tiết của sản phẩm.
+***********************************************************************************************************************
+![](http://sv1.upsieutoc.com/2017/05/24/add.png)
 Giao diện khi người dùng chọn "Add to Cart" *Thêm sản phẩm vào giỏ hàng*
-![](https://scontent.fsgn3-1.fna.fbcdn.net/v/t34.0-12/18600586_1206180626154352_1541549147_n.png?oh=70526e66b60dc448709836ea417c2f20&oe=591FDC8B)
+***********************************************************************************************************************
+![](http://sv1.upsieutoc.com/2017/05/24/checkout.png)
 Giao diện thanh toán sản phẩm có trong giỏ hàng.
-![](https://scontent.fsgn3-1.fna.fbcdn.net/v/t34.0-12/18554537_1206180632821018_1378956674_n.png?oh=5e986727584976b4ca2e13e06368f680&oe=591FB987)
+***********************************************************************************************************************
+![](http://sv1.upsieutoc.com/2017/05/24/register1.png)
+![](http://sv1.upsieutoc.com/2017/05/24/register2.png)
 Giao diện đăng ký.
-![](https://scontent.fsgn3-1.fna.fbcdn.net/v/t34.0-12/18554981_1206180636154351_1411362333_n.png?oh=1fc2ce1e2bf649ef00b179e85758614d&oe=591F890D)
+***********************************************************************************************************************
+![](http://sv1.upsieutoc.com/2017/05/24/login.png)
 Giao diện đăng nhập.
-![](https://scontent.fsgn3-1.fna.fbcdn.net/v/t34.0-12/18579048_1206180662821015_1718127001_n.png?oh=ad7bf5045ad0710f8afe5f3024654a3d&oe=59200021)
+***********************************************************************************************************************
+![](http://sv1.upsieutoc.com/2017/05/24/search.png)
 Giao diện khi  người dùng tìm kiếm một sản phẩm nào đó.
-![](https://scontent.fsgn3-1.fna.fbcdn.net/v/t34.0-12/18555229_1206180749487673_988874528_n.png?oh=37c27f0e061468a56dc0494d515f3759&oe=591FF6C9)
+***********************************************************************************************************************
+![](http://sv1.upsieutoc.com/2017/05/24/account.png)
 Giao diện chỉnh sửa các thông tin người dùng.
-![](https://scontent.fsgn3-1.fna.fbcdn.net/v/t35.0-12/18597121_1512233895462033_2003012808_o.png?oh=5e761e8bfff4f280aabd2b9c55bc2672&oe=59200197)
-Giao diện trang quản lý website bán hàng.
-
+***********************************************************************************************************************
+![](http://sv1.upsieutoc.com/2017/05/24/admin.png)
+Giao diện đăng nhập trang quản lý website bán hàng.
+***********************************************************************************************************************
+![](http://sv1.upsieutoc.com/2017/05/24/admin1.png)
+Giao diện tổng quan trang quản lý website bán hàng.
+***********************************************************************************************************************
+![](http://sv1.upsieutoc.com/2017/05/24/admin2.png)
+Giao diện chức năng thêm,xóa,sửa trên trang quản lý website bán hàng.
+***********************************************************************************************************************
 *** Các tính năng trong trang web:
 + Đăng nhập.
 + Đăng kí.
