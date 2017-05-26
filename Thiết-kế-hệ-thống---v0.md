@@ -102,6 +102,12 @@ public function deleteReview($review_id){}
 
 + Thêm sản phẩm vào mục yêu thích.
 + Xem giá trị đơn hàng.
+- $this->load->model('extension/extension');
+   $totals = array();
+   $taxes = $this->cart->getTaxes();
+   $total = 0;
+   $total_data = array('totals' => &$totals,'taxes'  => &$taxes,'total'  => &$total);
+
 + Xác nhận hủy đơn hàng.
 + Xử lý khiếu nại.
 + Xác nhận đơn hàng.
