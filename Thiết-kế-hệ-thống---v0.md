@@ -135,10 +135,21 @@ public function deleteReview($review_id){}
 - $this->cart->hasStock()
 
 + Cảnh báo khi sản phẩm hết hàng.
+- $this->language->get('entry_stock_status');
+
 + Thêm mới, xóa, sửa thông tin khách hàng.
+- public function edit() {} trong class ControllerCustomerCustomer của admin
+
 + Tìm kiếm theo tên, email, điện thoại, nhóm.
 
-
+// Search and replace
+if ($operation->getElementsByTagName('search')->item(0)->getAttribute('regex') != 'true') 
+{
+// Search
+$search = $operation->getElementsByTagName('search')->item(0)->textContent;
+$trim = $operation->getElementsByTagName('search')->item(0)->getAttribute('trim');
+$index = $operation->getElementsByTagName('search')->item(0)->getAttribute('index');
+}
 *** Website được sử dụng thư viện mã nguồn mở Opencart.
 
 
