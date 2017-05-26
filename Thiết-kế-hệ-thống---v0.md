@@ -45,12 +45,16 @@ Giao diện chức năng thêm,xóa,sửa trên trang quản lý website bán h�
 *** Các tính năng trong trang web:
 + Đăng nhập. 
 - isset($this->request->post['username']) || !isset($this->request->post['password']) || !$this->user->login($this->request->post['username'], html_entity_decode($this->request->post['password'], ENT_QUOTES, 'UTF-8'))
-+ Đăng kí. - $this->model_account_activity->addActivity('register', $activity_data);
-+ Tìm lại mật khẩu đã quên. - $message .= $this->url->link('common/reset', 'code=' . $code, true) . "\n\n";
++ Đăng kí. 
+- $this->model_account_activity->addActivity('register', $activity_data);
 
-+ Tìm kiếm sản phẩm theo từ khóa, danh mục, giá. - $this->request->get['loại cần tìm'];
++ Tìm lại mật khẩu đã quên. 
+- $message = $this->url->link('common/reset', 'code=' . $code, true) . "\n\n";
+
++ Tìm kiếm sản phẩm theo từ khóa, danh mục, giá.
+- $this->request->get['loại cần tìm'];
+
 + Xem hình ảnh sản phẩm dạng slide show.
-
 $results = $this->model_design_banner->getBanner($setting['banner_id']);
 foreach ($results as $result) {
 			if (is_file(DIR_IMAGE . $result['image'])) {
@@ -63,23 +67,28 @@ foreach ($results as $result) {
 		}
 
 + Cho phép zoom ảnh khi xem sản phẩm.
-+ Cho phép chọn hình thức vận chuyển. - $this->request->post['shipping_method'] trong ControllerApiOrder class
 
-+ Thêm sản phẩm vào danh sách mua hàng. $this->cart->add($product['product_id'], $product['quantity'], $option);
++ Cho phép chọn hình thức vận chuyển.
+- $this->request->post['shipping_method'] trong ControllerApiOrder class
 
-+ Xóa sản phẩm ra khỏi danh sách mua hàng. public function remove() trong class ControllerApiCart{}
++ Thêm sản phẩm vào danh sách mua hàng. 
+- $this->cart->add($product['product_id'], $product['quantity'], $option);
 
-+ Thanh toán sản phẩm ( Visa, Thanh toán khi nhận hàng,v..v..). $this->session->data['payment_method']
-+ Ngoài các chức năng hiển thị các sản phẩm, trang web còn có các chức năng mua hàng và kho hàng. - class ControllerSaleOrder
++ Xóa sản phẩm ra khỏi danh sách mua hàng. 
+- public function remove() trong class ControllerApiCart{}
+
++ Thanh toán sản phẩm ( Visa, Thanh toán khi nhận hàng,v..v..).
+- $this->session->data['payment_method']
+
++ Ngoài các chức năng hiển thị các sản phẩm, trang web còn có các chức năng mua hàng và kho hàng. 
+- class ControllerSaleOrder
+
 + Đánh giá, review sản phẩm.
 
-public function addReview($data) {
-		$this->db->query("INSERT INTO " . DB_PREFIX . "review SET author = '" . $this->db->escape($data['author']) . "', product_id = '" . (int)$data['product_id'] . "', text = '" . $this->db->escape(strip_tags($data['text'])) . "', rating = '" . (int)$data['rating'] . "', status = '" . (int)$data['status'] . "', date_added = '" . $this->db->escape($data['date_added']) . "'");
-
+- public function addReview($data) {
+$this->db->query("INSERT INTO " . DB_PREFIX . "review SET author = '" . $this->db->escape($data['author']) . "', product_id = '" . (int)$data['product_id'] . "', text = '" . $this->db->escape(strip_tags($data['text'])) . "', rating = '" . (int)$data['rating'] . "', status = '" . (int)$data['status'] . "', date_added = '" . $this->db->escape($data['date_added']) . "'");
 		$review_id = $this->db->getLastId();
-
 		$this->cache->delete('product');
-
 		return $review_id;
 	}
 public function editReview($review_id, $data) {}
@@ -87,8 +96,7 @@ public function deleteReview($review_id){}
 ...
 
 + So sánh sản phẩm đang xem với một sản phẩm tương đương khác.
-
-foreach ($this->session->data['compare'] as $key => $product_id) {
+- foreach ($this->session->data['compare'] as $key => $product_id) {
 			$product_info = $this->model_catalog_product->getProduct($product_id);
 ...}
 
