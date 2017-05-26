@@ -87,6 +87,11 @@ public function deleteReview($review_id){}
 ...
 
 + So sánh sản phẩm đang xem với một sản phẩm tương đương khác.
+
+foreach ($this->session->data['compare'] as $key => $product_id) {
+			$product_info = $this->model_catalog_product->getProduct($product_id);
+...}
+
 + Thêm sản phẩm vào mục yêu thích.
 + Xem giá trị đơn hàng.
 + Xác nhận hủy đơn hàng.
