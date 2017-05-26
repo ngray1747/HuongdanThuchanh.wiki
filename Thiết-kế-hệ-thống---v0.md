@@ -82,6 +82,9 @@ public function addReview($data) {
 
 		return $review_id;
 	}
+public function editReview($review_id, $data) {}
+public function deleteReview($review_id){}
+...
 
 + So sánh sản phẩm đang xem với một sản phẩm tương đương khác.
 + Thêm sản phẩm vào mục yêu thích.
