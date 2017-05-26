@@ -43,8 +43,8 @@ Giao diện tổng quan trang quản lý website bán hàng.
 Giao diện chức năng thêm,xóa,sửa trên trang quản lý website bán hàng.
 ***********************************************************************************************************************
 *** Các tính năng trong trang web:
-+ Đăng nhập.
-+ Đăng kí.
++ Đăng nhập. - 	protected function validate() {}
++ Đăng kí. - class ControllerAccountRegister {}
 + Tìm lại mật khẩu đã quên.
 + Tìm kiếm sản phẩm theo từ khóa, danh mục, giá.
 + Xem hình ảnh sản phẩm dạng slide show.
