@@ -76,6 +76,7 @@ public function deleteReview($review_id){}
 + Tìm kiếm theo tên, email, điện thoại, nhóm.
 
 *** Website được sử dụng thư viện mã nguồn mở Opencart, các chức năng trên được liệt kê trong folder opencart/upload/controller. Tùy vào các chức năng tương ứng mà có các hàm xử lý tương ứng được liệt kê trong các folder account,api,affiliate.
+
 *** Các thư viện được sử dụng :
 * "cardinity/cardinity-sdk-php": "^1.0".
 * "braintree/braintree_php" : "3.2.0".
