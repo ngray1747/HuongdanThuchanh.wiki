@@ -109,15 +109,31 @@ public function deleteReview($review_id){}
    $total_data = array('totals' => &$totals,'taxes'  => &$taxes,'total'  => &$total);
 
 + Xác nhận hủy đơn hàng.
+- $data['cancel'] = $this->url->link('sale/order', 'token=' . $this->session->data['token'] . $url, true);
+
 + Xử lý khiếu nại.
+
 + Xác nhận đơn hàng.
+- public function paymentRequestInfo() {
+
 + Hỗ trợ đa ngôn ngữ.
+- class ModelLocalisationLanguage {}
+
 + Chat hỗ trợ khi truy cập vào web.
+- Google Hangouts
+
 + Bảo mật thông tin khách hàng.
 *** Về phần quản lý website bán hàng.
-+ Thêm, xóa, sửa sản phẩm trong trang web.
-+ Thiết lập các thông số cho sản phẩm.
++ Thêm, xóa, sửa sản phẩm trong trang web, Thiết lập các thông số cho sản phẩm.
+
+- public function addCategory($data) {}
+  public function editCategory($category_id, $data) {}
+  public function deleteCategory($category_id) {}
+  public function repairCategories($parent_id = 0) {}
+
 + Thiết lập tình trạng còn hàng/ hết hàng.
+- $this->cart->hasStock()
+
 + Cảnh báo khi sản phẩm hết hàng.
 + Thêm mới, xóa, sửa thông tin khách hàng.
 + Tìm kiếm theo tên, email, điện thoại, nhóm.
