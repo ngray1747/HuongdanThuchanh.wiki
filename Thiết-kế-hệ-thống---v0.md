@@ -43,11 +43,25 @@ Giao diện tổng quan trang quản lý website bán hàng.
 Giao diện chức năng thêm,xóa,sửa trên trang quản lý website bán hàng.
 ***********************************************************************************************************************
 *** Các tính năng trong trang web:
-+ Đăng nhập. - 	protected function validate() {}
-+ Đăng kí. - class ControllerAccountRegister {}
-+ Tìm lại mật khẩu đã quên.
-+ Tìm kiếm sản phẩm theo từ khóa, danh mục, giá.
++ Đăng nhập. 
+- isset($this->request->post['username']) || !isset($this->request->post['password']) || !$this->user->login($this->request->post['username'], html_entity_decode($this->request->post['password'], ENT_QUOTES, 'UTF-8'))
++ Đăng kí. - $this->model_account_activity->addActivity('register', $activity_data);
++ Tìm lại mật khẩu đã quên. - $message .= $this->url->link('common/reset', 'code=' . $code, true) . "\n\n";
+
++ Tìm kiếm sản phẩm theo từ khóa, danh mục, giá. - $this->request->get['loại cần tìm'];
 + Xem hình ảnh sản phẩm dạng slide show.
+
+$results = $this->model_design_banner->getBanner($setting['banner_id']);
+foreach ($results as $result) {
+			if (is_file(DIR_IMAGE . $result['image'])) {
+				$data['banners'][] = array(
+					'title' => $result['title'],
+					'link'  => $result['link'],
+					'image' => $this->model_tool_image->resize($result['image'], $setting['width'], $setting['height'])
+				);
+			}
+		}
+
 + Cho phép zoom ảnh khi xem sản phẩm.
 + Cho phép chọn hình thức vận chuyển.
 + Thêm sản phẩm vào danh sách mua hàng.
